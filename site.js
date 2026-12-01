@@ -6,7 +6,7 @@
 
 const LINKS = {
   printable: "https://daysinink.gumroad.com/l/days-in-ink",
-  paperback: "",   // Amazon product page, once KDP approves the book
+  paperback: "https://www.amazon.com/dp/B0HSSV65PM",   // Amazon.com product page (KDP, live 24 Nov 2026)
   plants: "https://daysinink.gumroad.com/l/leaf-by-leaf",
   bundle: "",      // a Gumroad bundle of the two PDFs; its card stays hidden until this is set
   sample: "",      // a free ($0) Gumroad product with one sample month; the block stays hidden until set
